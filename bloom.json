@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "primes": [2, 3, 5, 7, 11, 13, 17],
+  "moduli": [3, 7, 31, 127, 524287, 8191, 131071],
+  "rings": ["abstract", "background", "method", "results", "falsifiability", "limitations", "appendix"],
+  "🌺": [1, 1, 1, 1, 1, 1, 1],
+  "🧬": 510510,
+  "🛡️": [0, 0, 2, 97, 510510, 2668, 117297],
+  "fold": 510510
+}
